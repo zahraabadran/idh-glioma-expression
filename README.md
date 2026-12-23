@@ -55,7 +55,7 @@ Generated plots are written to results/figures.
 
 ## Status
 
-- [ ] Load and inspect data
+- [X] Load and inspect data
 - [ ] Match expression and phenotype tables by sample ID
 - [ ] Differential expression analysis
 - [ ] Volcano plot
